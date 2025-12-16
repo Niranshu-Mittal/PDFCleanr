@@ -1,0 +1,7 @@
+numpy
+opencv-python
+pdf2image
+img2pdf
+torch
+torchvision
+pillow
